@@ -50,7 +50,7 @@
   </li>
   <li>
     <p class="consultancy-role">Deputy Responsible (Responsible: Prof. Michele Calvi)</p>
-    <h2>School Project – Seismic Risk Assessment of School Buildings in Italy</h2>
+    <h2>Seismic Risk Assessment of School Buildings in Italy</h2>
     <p class="consultancy-institution">Eucentre Foundation</p>
     <p class="consultancy-client"><strong>Contractor</strong> Centro di Geomorfologia Integrata per l&#39;Area del Mediterraneo (CGIAM) and MIUR</p>
   </li>
