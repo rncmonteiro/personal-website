@@ -1,4 +1,4 @@
-### Post-doctoral and Post-graduate Researchers
+### Current Post-doctoral and Post-graduate Researchers
 
 <div style="display:flex; align-items:flex-start; gap:22px; margin:18px 0 24px; flex-wrap:wrap;">
   <img src="assets/gianrocco-mucedero.jpg" alt="Gianrocco Mucedero" width="180" height="180" style="width:180px !important; min-width:180px; max-width:180px; height:180px !important; min-height:180px; max-height:180px; object-fit:cover; border-radius:6px; flex-shrink:0;">
@@ -110,7 +110,7 @@
   </div>
 </div>
 
-### PhD Students
+### Current PhD Students
 
 [S] Main Supervisor, [CS] Co-Supervisor
 
@@ -214,7 +214,7 @@
   </div>
 </div>
 
-### Master Students
+### Current Master Students
 
 <div style="display:flex; align-items:flex-start; gap:22px; margin:18px 0 24px; flex-wrap:wrap;">
   <img src="assets/ashi-a.jpg" alt="Antonio Ashi" width="180" height="180" style="width:180px !important; min-width:180px; max-width:180px; height:180px !important; min-height:180px; max-height:180px; object-fit:cover; border-radius:6px; flex-shrink:0;">
@@ -233,7 +233,7 @@
 
 ## Alumni
 
-### Post-doctoral and Post-graduate Researchers
+### Past Post-doctoral and Post-graduate Researchers
 
 <div style="margin:14px 0 22px;">
   <div style="border:0 !important;"><strong>Nicola Scattarreggia</strong> (Italy)</div>
@@ -456,7 +456,7 @@
   </details>
 </div>
 
-### PhD Students
+### Past PhD Students
 
 <div style="margin:14px 0 22px;">
   <div style="border:0 !important;"><strong>Rita Couto</strong> (Portugal)</div>
@@ -747,7 +747,7 @@
     </details>
 </div>
 
-### Master Students
+### Past Master Students
 
 <span style="color:var(--ink)">Christou. I. — MSc in Civil Engineering for Mitigation of Risk from Natural Hazards (ROSE)  
 Towards a Database of Fragility Functions for Retrofitted RC Buildings for Regional Analysis</span>
