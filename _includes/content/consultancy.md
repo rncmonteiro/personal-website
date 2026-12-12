@@ -26,7 +26,7 @@
   </li>
   <li>
     <p class="consultancy-role">Consultant</p>
-    <h2>Piano di sviluppo della Fondazione IRCCS Policlinico San Matteo - Documento di Indirizzo della Progettazione</h2>
+    <h2>Development Plan for the IRCCS Policlinico San Matteo Foundation – Project Design Guidelines</h2>
     <p class="consultancy-institution">IUSS Pavia and Eucentre Foundation</p>
     <p class="consultancy-description">Sezione “Rischi da catastrofi naturali e originate dall’uomo”</p>
     <p class="consultancy-client"><strong>Contractor</strong> Fondazione IRCCS Policlinico San Matteo</p>
@@ -45,12 +45,12 @@
   </li>
   <li>
     <p class="consultancy-role">Consultant/Seismic Risk Expert</p>
-    <h2>Definizione struttura e contenuti del corso “Regional Training Course on Seismic Safety for Nuclear Installations: from Hazard Assessment to Structural Analysis”</h2>
+    <h2>Definition of the structure and content of the course “Regional Training Course on Seismic Safety for Nuclear Installations: from Hazard Assessment to Structural Analysis”</h2>
     <p class="consultancy-client"><strong>Contractor</strong> International Agency for Atomic Energy (IAEA), United Nations</p>
   </li>
   <li>
     <p class="consultancy-role">Deputy Responsible (Responsible: Prof. Michele Calvi)</p>
-    <h2>Progetto Scuole – Valutazione del rischio sismico di edifici scolastici in Italia</h2>
+    <h2>School Project – Seismic Risk Assessment of School Buildings in Italy</h2>
     <p class="consultancy-institution">Eucentre Foundation</p>
     <p class="consultancy-client"><strong>Contractor</strong> Centro di Geomorfologia Integrata per l&#39;Area del Mediterraneo (CGIAM) and MIUR</p>
   </li>
