@@ -257,3 +257,12 @@ h1 { font: 400 clamp(2.7rem, 6vw, 5rem)/1.03 var(--serif); letter-spacing: -.045
 @media (width <= 54rem) {
   .tile-consultancy { grid-column: 1 / -1; }
 }
+
+/* Homepage mosaic: coordinated blue shades with dark, readable text. */
+.page-home .tile-about { background: #e8f1f8; border-top-color: #7fa6c7; }
+.page-home .tile-team { background: #dceaf5; border-top-color: #7199bb; }
+.page-home .tile-publications { background: #cfe1ef; border-top-color: #648db1; }
+.page-home .tile-projects { background: #e3edf6; border-top-color: #88aaca; }
+.page-home .tile-teaching { background: #d5e5f1; border-top-color: #6f98bc; }
+.page-home .tile-activities { background: #edf3f8; border-top-color: #93b1cc; }
+.page-home .tile-consultancy { background: #c5dced; border-top-color: #5f87aa; }
