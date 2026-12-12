@@ -93,6 +93,7 @@ h1 { font: 400 clamp(2.7rem, 6vw, 5rem)/1.03 var(--serif); letter-spacing: -.045
 .page-publications .cv-section > p + p { border-top: 1px solid var(--line); padding-top: .9rem; }
 :is(#projects, #consultancy) > ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
 :is(#projects, #consultancy) > ul > li { margin: 0; background: var(--paper); border-top: 2px solid #8fa8bd; padding: .9rem; }
+#projects > ul > li > p:first-child { margin: 0; }
 #team > div:has(> img) { background: var(--paper); padding: 1rem; border: 1px solid var(--line); }
 .site-footer { border-top: 1px solid var(--line); margin-block: 2rem 0; padding-block: 1.1rem 1.65rem; display: flex; justify-content: space-between; gap: 1rem; color: var(--muted); font-size: .9rem; }
 @media (max-width: 54rem) {
