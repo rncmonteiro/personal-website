@@ -14,7 +14,7 @@
 ### Editorial
 
 - Assistant Editor and Editorial Board Member, [Journal of Earthquake Engineering – Taylor and Francis](https://www.tandfonline.com/journals/ueqe20/about-this-journal#aims-and-scope)
-- Associate Editor, [Frontiers of Built Environment, (Earthquake Engineering)](https://www.frontiersin.org/journals/built-environment/sections/earthquake-engineering)
+- Associate Editor, [Frontiers of Built Environment (Earthquake Engineering)](https://www.frontiersin.org/journals/built-environment/sections/earthquake-engineering)
 
 ### Professional
 
