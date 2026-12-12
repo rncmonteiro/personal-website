@@ -69,7 +69,7 @@
   summary: Invited talks and keynote lectures
   sections:
   - id: lectures
-    label: Keynote lectures and presentations
+    label: Keynote lectures
 - key: consultancy
   title: Consultancy
   url: consultancy.html
