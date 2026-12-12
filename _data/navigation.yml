@@ -20,12 +20,12 @@
   - id: languages
     label: Languages
 - key: team
-  title: Research Team
+  title: Team
   url: research-team.html
   summary: Researchers, PhD Students and Alumni
   sections:
   - id: team
-    label: Research Team
+    label: Team
   contents:
   - id: heading-post-doctoral-and-post-graduate-researchers
     label: Post-doctoral and Post-graduate Researchers
@@ -64,7 +64,7 @@
   - id: teaching
     label: Teaching
 - key: activities
-  title: Keynote lectures and presentations
+  title: Keynote lectures
   url: activities.html
   summary: Invited talks and keynote lectures
   sections:
