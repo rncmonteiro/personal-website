@@ -67,7 +67,7 @@ h1 { font: 400 clamp(2.7rem, 6vw, 5rem)/1.03 var(--serif); letter-spacing: -.045
 .mosaic { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 1rem; }
 .tile {
   grid-column: span 4;
-  display: flex; flex-direction: column; justify-content: end; gap: .35rem;
+  display: flex; flex-direction: column; justify-content: flex-start; gap: .35rem;
   min-height: 9.2rem; padding: 1.35rem;
   border: 1px solid var(--line); border-top: 3px solid #7e9cb6;
   text-decoration: none; color: var(--navy); background: #fff;
