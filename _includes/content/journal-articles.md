@@ -1,6 +1,8 @@
 ## Journal articles
 
-[**100.** Gebrekidan, A.G., Scattarreggia, N., Cogliano, M., Monteiro, R. (2026) Multi-Criteria RC Bridge Seismic Retrofitting considering Environmental Impact, Journal of Earthquake Engineering. In-Press.](https://doi.org/10.1080/13632469.2026.2712444)
+**101.** Gebrekidan, A.G., Scattarreggia, N., Cogliano, M., Monteiro, R. (2026) Multi-Criteria RC Bridge Seismic Retrofitting considering Environmental Impact, Journal of Earthquake Engineering. In-Press. [Article page](https://doi.org/10.1080/13632469.2026.2712444)
+
+[**100.** Calò, M., Pavese, A., Monteiro, R. (2027) Applied Element Modelling of a Full-Scale Ageing Prestressed Concrete Bridge Girder Using Bayesian-Informed Material Scenarios, Infrastructures, 12(1), 7.](https://www.mdpi.com/2412-3811/12/1/7)
 
 **99.** Jusufi, L., Monteiro, R., Mucedero, G., Apostolska, R. (2026) Integrating social vulnerability and seismic risk mapping for nationwide retrofit prioritisation in North Macedonia, Bulletin of Earthquake Engineering, In-Press.
 
