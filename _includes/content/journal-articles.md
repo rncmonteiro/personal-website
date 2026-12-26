@@ -1,10 +1,16 @@
 ## Journal articles
 
-**101.** Gebrekidan, A.G., Scattarreggia, N., Cogliano, M., Monteiro, R. (2026) Multi-Criteria RC Bridge Seismic Retrofitting considering Environmental Impact, Journal of Earthquake Engineering. In-Press. [Article page](https://doi.org/10.1080/13632469.2026.2712444)
 
-[**100.** Calò, M., Pavese, A., Monteiro, R. (2027) Applied Element Modelling of a Full-Scale Ageing Prestressed Concrete Bridge Girder Using Bayesian-Informed Material Scenarios, Infrastructures, 12(1), 7.](https://www.mdpi.com/2412-3811/12/1/7)
+**[2027]**
 
-**99.** Jusufi, L., Monteiro, R., Mucedero, G., Apostolska, R. (2026) Integrating social vulnerability and seismic risk mapping for nationwide retrofit prioritisation in North Macedonia, Bulletin of Earthquake Engineering, In-Press.
+**101.** Gebrekidan, A.G., Scattarreggia, N., Cogliano, M., Monteiro, R. (2027) Multi-Criteria RC Bridge Seismic Retrofitting considering Environmental Impact, Journal of Earthquake Engineering. In-Press. [Article page](https://doi.org/10.1080/13632469.2026.2712444)
+
+**100.** Jusufi, L., Monteiro, R., Mucedero, G., Apostolska, R. (2026) Integrating social vulnerability and seismic risk mapping for nationwide retrofit prioritisation in North Macedonia, Bulletin of Earthquake Engineering, In-Press.
+
+
+[**99.** Calò, M., Pavese, A., Monteiro, R. (2027) Applied Element Modelling of a Full-Scale Ageing Prestressed Concrete Bridge Girder Using Bayesian-Informed Material Scenarios, Infrastructures, 12(1), 7.](https://www.mdpi.com/2412-3811/12/1/7)
+
+**[2026]**
 
 [**98.** Mucedero, G., Yukselen, B., Couto, R., Calvi, G.M., Monteiro, R. (2026) Beyond structural safety: downtime-based performance criteria as future design objectives for Italian buildings, Journal of Earthquake Engineering, 30(7), 1632-1657.](https://doi.org/10.1080/13632469.2025.2605583)
 
@@ -22,6 +28,9 @@
 
 [**91.** Hamidpour, S., Scattarreggia, N., Nascimbene, R., Monteiro, R. (2026) A risk-based quantitative approach for priority assessment of ageing bridges accounting for deterioration, Structure and Infrastructure Engineering, 22(3), 490-505.](https://doi.org/10.1080/15732479.2024.2339343)
 
+
+**[2025]**
+
 [**90.** Yukselen, B., Mucedero, G., Monteiro, R. (2025) Evaluation and enhancement of optimisation algorithms for automated seismic retrofitting of existing buildings, Journal of Earthquake Engineering, 29(14), 2959–2992.](https://doi.org/10.1080/13632469.2025.2541237)
 
 [**89.** Couto, R., Mucedero, G., Bento, R., Monteiro, R. (2025) Priority analysis framework for equitable seismic and energy-efficiency renovation of residential buildings applied to mainland Portugal, Earthquake Spectra, 41(3), 1941-1976.](https://doi.org/10.1177/87552930251335282)
@@ -31,6 +40,9 @@
 [**87.** Mucedero, G., Gabbianelli, G., Rapone, A., Monteiro, R. (2025) A practice-oriented methodology for seismic loss assessment of steel storage pallet racks, Engineering Structures, 333, 120187.](https://doi.org/10.1016/j.engstruct.2025.120187)
 
 [**86.** Abarca, A., Monteiro, R., O’Reilly, G. (2025) Seismic Risk Prioritisation Schemes for Reinforced Concrete Bridge Portfolios, Structure and Infrastructure Engineering, 21(1), 46-69.](https://doi.org/10.1080/15732479.2023.2187424)
+
+
+**[2024]**
 
 [**85.** Merino, R., Mucedero, G., Perrone, D., Filiatrault, A., Monteiro, R., Nascimbene, R. (2024) Influence of acceleration-sensitive non-structural element classification on seismic loss estimation of a case-study building in Italy, Journal of Building Engineering, 98, 111399.](https://doi.org/10.1016/j.jobe.2024.111399)
 
@@ -47,6 +59,9 @@
 [**79.** Mucedero, G., Monteiro, R. (2024) An integrated regional prioritisation framework for seismic and energy-efficiency performance upgrading of residential buildings, International Journal of Disaster Risk Reduction, 103, 104341.](https://doi.org/10.1016/j.ijdrr.2024.104341)
 
 [**78.** Mucedero, G., Perrone, D., Monteiro, R. (2024) Generalised Storey Loss Functions for Seismic Loss Assessment of Italian Residential Buildings, Journal of Earthquake Engineering, 28(2), 451-474.](https://doi.org/10.1080/13632469.2023.2218491)
+
+
+**[2023]**
 
 [**77.** Grigoratos, I., Poggi, V., Danciu, L., Monteiro, R. (2023) Homogenizing instrumental earthquake catalogs – a case study around the Dead Sea Transform Fault Zone, Seismica, 2(2).](https://doi.org/10.26443/seismica.v2i2.402)
 
@@ -67,6 +82,9 @@
 [**69.** Ozsarac, V., Monteiro, R., Askan, A., Calvi, G.M. (2023) Impact of local site effects on seismic risk assessment of reinforced concrete bridges, Soil Dynamics and Earthquake Engineering, 164, 107624.](https://doi.org/10.1016/j.soildyn.2022.107624)
 
 [**68.** Clemett, N., Carofilis, W., Gabbianelli, G., O’Reilly, G., Monteiro, R. (2023) Optimal Combined Seismic and Energy Efficiency Retrofitting for Existing Buildings in Italy, Journal of Structural Engineering (ASCE), 140(1), 04022207.](https://doi.org/10.1061/(ASCE)ST.1943-541X.0003500)
+
+
+**[2022]**
 
 [**67.** Mucedero, G., Perrone, D., Monteiro, R. (2022) Infill Variability and Modelling Uncertainty Implications on the Seismic Loss Assessment of an Existing RC Italian School Building, Applied Sciences, 12, 12002.](https://doi.org/10.3390/app122312002)
 
@@ -98,6 +116,9 @@
 
 [**53.** Gabbianelli, G., Perrone, D., Brunesi, E., Monteiro, R. (2022) Seismic acceleration demand and fragility assessment of storage tanks installed in industrial steel moment-resisting frame structures, Soil Dynamics and Earthquake Engineering, 152, 107016.](https://doi.org/10.1016/j.soildyn.2021.107016)
 
+
+**[2021]**
+
 [**52.** Shahnazaryan, D., O’Reilly, G., Monteiro, R. (2021) Story Loss Functions for Seismic Design and Assessment: Development of Tools and Application, Earthquake Spectra, 37(4), 2813-2839.](https://doi.org/10.1177/87552930211023523)
 
 [**51.** Zuccolo, E., O’Reilly, G., Poggi, V., Monteiro, R. (2021) haselREC: an automated open-source ground motion record selection and scaling tool, Bulletin of Earthquake Engineering. 19(14), 5747–5767.](https://doi.org/10.1007/s10518-021-01214-w)
@@ -111,6 +132,9 @@
 [**47.** Perdomo, C., Monteiro, R. (2021) Extension of Displacement-Based Simplified Procedures to Seismic Loss Assessment of Multi-Span RC Bridges, Earthquake Engineering and Structural Dynamics. 50(4), 1101-1124.](https://doi.org/10.1002/eqe.3389)
 
 [**46.** Vecere, A., Martina, M., Monteiro, R., Galasso, C. (2021) Satellite precipitation–based extreme event detection for flood index insurance, International Journal of Disaster Risk Reduction, 55, 102108.](https://doi.org/10.1016/j.ijdrr.2021.102108)
+
+
+**[2020]**
 
 [**45.** Gabbianelli, G., Perrone, D., Brunesi, E., Monteiro, R. (2020) Seismic Acceleration and Displacement Demand Profiles of Non-Structural Elements in Hospital Buildings, Buildings, 10, 243.](https://doi.org/10.3390/buildings10120243)
 
@@ -136,6 +160,9 @@
 
 [**34.** Perrone, D., O’Reilly, G., Monteiro, R., Filiatrault, A. (2020) Assessing seismic risk in typical Italian school buildings: from in-situ survey to loss estimation, International Journal of Disaster Risk Reduction, 44, 101448.](https://doi.org/10.1016/j.ijdrr.2019.101448)
 
+
+**[2019]**
+
 [**33.** González, I., Silva, A., Macedo, L., Monteiro, R., Castro, J.M. (2019) Critical Assessment of Estimation Procedures for Floor Acceleration Demands in Steel Moment-Resisting Frames, Frontiers in Built Environment, 5(139).](https://doi.org/10.3389/fbuil.2019.00139)
 
 [**32.** Silva, V., Akkar, S., Baker, J., Bazzurro, P., Castro, J.M., Crowley, H., Dolsek, M., Galasso, C., Lagomarsino, S., Monteiro, R., Perrone, D., Pitilakis, K., Vamvatsikos, D. (2019) Current Challenges and Future Trends in Analytical Fragility and Vulnerability Modelling, Earthquake Spectra, 35(4), 1927-1952.](https://doi.org/10.1193/042418EQS101O)
@@ -156,6 +183,9 @@
 
 [**24.** O’Reilly, G., Perrone, D., Fox, M., Monteiro, R., Filiatrault, A., Lanese, I., Pavese, A. (2019) System Identification and Seismic Assessment Modelling Implications for Italian School Buildings, Journal of Performance of Constructed Facilities (ASCE), 33(1), 04018089.](https://doi.org/10.1061/(ASCE)CF.1943-5509.0001237)
 
+
+**[2018]**
+
 [**23.** Rodriquez, C., Monteiro, R., Ceresa, P. (2018) Assessing seismic social vulnerability in urban centres - the case-study of Nablus, Palestine, International Journal of Architectural Heritage, 12(7-8), 1216-1230.](https://doi.org/10.1080/15583058.2018.1503369)
 
 [**22.** Di Meo, A., Borzi, B., Faravelli, M., Pagano, M., Ceresa, P., Monteiro, R., Al-Dabbeek, J. (2018) Seismic Vulnerability Assessment of the Urban Building Environment in Nablus - Palestine, International Journal of Architectural Heritage, 12(7-8), 1196-1215.](https://doi.org/10.1080/15583058.2018.1503364)
@@ -174,11 +204,17 @@
 
 [**15.** Sousa, L., Monteiro, R. (2018) Seismic retrofit options for non-structural building partition walls: impact on loss estimation and cost-benefit analysis, Engineering Structures, 161, 8-27.](https://doi.org/10.1016/j.engstruct.2018.01.028)
 
+
+**[2017]**
+
 [**14.** Perdomo, C., Monteiro, R., Sucuoğlu, H. (2017) Generalized force vectors for multi-mode pushover analysis of bridges, Bulletin of Earthquake Engineering, 15(12), 5247-5280.](https://doi.org/10.1007/s10518-017-0179-6)
 
 [**13.** Silva, A., Jiang, Y., Castro, J.M., Silvestre, N., Monteiro, R. (2017) Monotonic and cyclic flexural behaviour of square/rectangular rubberized concrete-filled steel tubes, Journal of Constructional Steel Research, 139, 385-396.](https://doi.org/10.1016/j.jcsr.2017.09.006)
 
 [**12.** Vecere, A., Monteiro, R., Ammann, W.J., Giovinazzi, S., Melo Santos, R.H. (2017) Predictive models for post disaster shelter needs assessment, International Journal of Disaster Risk Reduction, 21, 44-62.](https://doi.org/10.1016/j.ijdrr.2016.11.010)
+
+
+**[2016]**
 
 [**11.** Zelaschi, C., Monteiro, R., Pinho, R. (2016) Parametric Characterization of RC Bridges for Seismic Assessment Purposes, Structures, 7, 14-24.](https://doi.org/10.1016/j.istruc.2016.04.003)
 
@@ -194,9 +230,18 @@
 
 [**5.** Monteiro, R., Delgado, R., Pinho, R. (2016) Probabilistic Seismic Assessment of RC Bridges: Part I - Uncertainty Models, Structures, 5, 258-273.](https://doi.org/10.1016/j.istruc.2015.08.002)
 
+
+**[2014]**
+
 [**4.** Monteiro, R., Marques, M., Adhikari, G., Casarotti, C., Pinho, R. (2014) Spectral reduction factors evaluation for seismic assessment of frame buildings, Engineering Structures, 77, 129-142.](https://doi.org/10.1016/j.engstruct.2014.07.041)
 
+
+**[2013]**
+
 [**3.** Pinho, R., Marques, M., Monteiro, R., Casarotti, C., Delgado, R. (2013) Evaluation of nonlinear static procedures in the assessment of building frames, Earthquake Spectra, 29(4), 1459-1476.](https://doi.org/10.1193/100910EQS169M)
+
+
+**[2009]**
 
 [**2.** Casarotti, C., Monteiro, R., Pinho, R. (2009) Verification of spectral reduction factors for seismic assessment of bridges, Bulletin of the New Zealand Society for Earthquake Engineering, 42(2), 111-121.](https://bulletin.nzsee.org.nz/article/view/305)
 
